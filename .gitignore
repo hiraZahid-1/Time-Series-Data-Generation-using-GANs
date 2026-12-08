@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Experiment outputs and model checkpoints
+BoltGAN_EnergyAppliances_Results/
+outputs/
+results/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local environment and secrets
+.env
+.env.*
+
+# Keep the dataset directory structure in Git; review data licensing/privacy
+# before committing actual datasets.
